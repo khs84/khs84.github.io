@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>과학 게임 모음</title>
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #f3f8ff; --ink: #1f3a5f; --card: #fff; --shadow: 0 8px 0 rgba(31,58,95,.15); }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    background: var(--bg); color: var(--ink); font-family: "Jua", "Malgun Gothic", sans-serif;
+    user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; touch-action: manipulation;
+    display: flex; flex-direction: column; align-items: center; padding: 3vh 4vw 4vh; gap: 3vh; min-height: 100vh;
+  }
+  h1 { margin: 0; font-weight: 400; font-size: clamp(28px, min(5vw, 9vh), 200px); text-align: center; }
+  h1 small { display: block; font-size: .45em; opacity: .7; margin-top: .3em; }
+  .grid {
+    flex: 1; width: 100%; max-width: 2400px; display: grid; gap: 3vmin;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); align-content: center;
+  }
+  a.card {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.5vmin;
+    background: var(--card); color: var(--ink); text-decoration: none; border-radius: 4vmin; padding: 4vmin 2vmin;
+    box-shadow: var(--shadow); border: 6px solid transparent; transition: transform .1s;
+  }
+  a.card:active { transform: translateY(6px); box-shadow: 0 2px 0 rgba(31,58,95,.15); }
+  a.card:hover { border-color: #9cc9ee; }
+  .emo { font-size: clamp(60px, min(11vw, 17vh), 360px); line-height: 1; }
+  .name { font-size: clamp(24px, min(3.2vw, 6vh), 120px); text-align: center; }
+  .desc { font-size: clamp(15px, min(1.6vw, 3vh), 60px); opacity: .7; text-align: center; }
+</style>
+</head>
+<body>
+  <h1>🔬 과학 게임 모음<small>생활 속 기체</small></h1>
+  <div class="grid">
+    <a class="card" href="https://khs84.github.io/pet-bottle-match/"><div class="emo">🧴</div><div class="name">빈 페트병 짝 맞추기</div><div class="desc">페트병 속에는 무엇이 있을까?</div></a>
+    <a class="card" href="https://khs84.github.io/pet-bottle-bubbles/"><div class="emo">🫧</div><div class="name">뽀글뽀글 거품 터뜨리기</div><div class="desc">페트병 속 공기 찾기</div></a>
+    <a class="card" href="https://khs84.github.io/balloon-pump/"><div class="emo">🎈</div><div class="name">풍선 불기</div><div class="desc">여러 가지 풍선 (3차시)</div></a>
+    <a class="card" href="https://khs84.github.io/save-the-snacks/"><div class="emo">🍪</div><div class="name">과자를 지켜라!</div><div class="desc">과자 속 공기 (4차시)</div></a>
+  </div>
+<script>
+  document.addEventListener("contextmenu", e => e.preventDefault());
+</script>
+</body>
+</html>
